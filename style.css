@@ -41,4 +41,7 @@ a:hover {
     text-decoration: underline;
     background-color: #ffffcc;
 }
-
+a {
+    color: #ff6600;   
+    font-weight: bold; 
+}
