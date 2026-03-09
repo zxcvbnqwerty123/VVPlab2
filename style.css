@@ -29,3 +29,7 @@ a.foo {
 body {
     background-color: #574b4b;
 }
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
