@@ -26,3 +26,6 @@ a.foo {
   text-decoration-color: white;
   color: white;
 }
+body {
+    background-color: #574b4b;
+}
