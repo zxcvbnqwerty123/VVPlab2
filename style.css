@@ -37,3 +37,8 @@ th {
     background-color: #4CAF50; 
     color: white;    
 }
+a:hover {
+    text-decoration: underline;
+    background-color: #ffffcc;
+}
+
